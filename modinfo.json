@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "hydroponics",
+  "name": "Hydroponics",
+  "description": "Grow crops in water-filled hydroponic trays: always watered, fed with nutrient concentrate, lit by grow lamps.",
+  "version": "1.0.0",
+  "authors": [
+    "pieman8072"
+  ],
+  "side": "Universal",
+  "website": "https://github.com/pieman8072/hydroponics",
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}

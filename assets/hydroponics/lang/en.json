@@ -1,0 +1,21 @@
+{
+  "game:tabname-hydroponics": "Hydroponics",
+  "block-farmland-hydroponic-*": "Hydroponic tray",
+  "blockdesc-farmland-hydroponic-*": "A waterproofed tray of clay pebbles. Plant seeds in it, keep it full of water and feed it nutrient concentrate.",
+  "block-growlamp-*": "Grow lamp",
+  "blockdesc-growlamp-*": "A bright lamp panel. Crops in hydroponic trays below it grow as if in full sun, even underground.",
+  "item-nutrientconcentrate": "Nutrient concentrate",
+  "itemdesc-nutrientconcentrate": "Potash, saltpeter and bone meal, ready to dissolve. Right-click a hydroponic tray to add it to the tray's nutrient reserve.",
+  "info-water": "Water: {0} / {1} L",
+  "info-nowater": "Out of water: pour in a bucket or jug, or put the tray next to water",
+  "info-nutrients": "Nutrient reserve: {0}",
+  "info-growthbonus": "Hydroponic growth bonus: +{0}%",
+  "tray-full": "The tray is already full of water",
+  "nutrients-full": "The tray can't hold any more nutrients yet",
+  "help-addwater": "Pour in water",
+  "help-addnutrients": "Add nutrients",
+  "handbook-tray-title": "Growing hydroponically",
+  "handbook-tray-text": "Plant seeds in a hydroponic tray just like in farmland. The tray needs no soil, no hoe and no rain.\n\nWater: right-click the tray (or the crop in it) with a bucket, jug or bowl of fresh water. A tray holds 50 litres and a growing crop drinks about 1.5 litres a day. A tray next to water, or on top of it, refills itself, so a row of trays along a channel never runs dry. While it has water the crop is always fully watered.\n\nNutrients: a new tray has hardly any. Right-click it with nutrient concentrate (potash, saltpeter and bone meal) to fill its nutrient reserve; the tray then keeps nitrogen, phosphorus and potassium at a high level by itself until the reserve runs out. Vanilla fertilisers work too.\n\nCrops in trays grow 25% faster than in farmland and no weeds sprout in them. Frost and heat still harm crops, so grow indoors or in a greenhouse in winter. Breaking a tray gives it back empty (the water and nutrients are lost).",
+  "handbook-lamp-title": "Grow lamps",
+  "handbook-lamp-text": "Crops in hydroponic trays count lamp light as sunlight. A grow lamp gives very bright light: hung right above a crop, or up to three blocks higher, it lets the crop grow at full speed with no sun at all, so trays work in cellars and caves. Click the underside of a block to hang the lamp from it; click the top of a block to stand it on the floor. Ordinary lamps help too, but they are not bright enough for full speed."
+}

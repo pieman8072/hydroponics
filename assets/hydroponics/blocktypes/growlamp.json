@@ -1,0 +1,129 @@
+{
+  "code": "growlamp",
+  "class": "hydroponics.GrowLamp",
+  "variantgroups": [
+    {
+      "code": "position",
+      "states": [
+        "ceiling",
+        "floor"
+      ]
+    }
+  ],
+  "attributes": {
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "hydroponics:handbook-lamp-title",
+          "text": "hydroponics:handbook-lamp-text"
+        }
+      ]
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "growlamp-ceiling"
+    ],
+    "hydroponics": [
+      "growlamp-ceiling"
+    ]
+  },
+  "shapeByType": {
+    "*-ceiling": {
+      "base": "hydroponics:block/growlamp-ceiling"
+    },
+    "*-floor": {
+      "base": "hydroponics:block/growlamp-floor"
+    }
+  },
+  "textures": {
+    "frame": {
+      "base": "hydroponics:block/lampframe"
+    },
+    "glow": {
+      "base": "hydroponics:block/lampglow"
+    }
+  },
+  "lightHsv": [
+    48,
+    2,
+    22
+  ],
+  "lightAbsorption": 0,
+  "blockmaterial": "Metal",
+  "drawtype": "json",
+  "replaceable": 100,
+  "resistance": 1,
+  "sounds": {
+    "place": "block/glass",
+    "break": "block/glass",
+    "hit": "block/glass"
+  },
+  "sideopaque": {
+    "all": false
+  },
+  "sidesolid": {
+    "all": false
+  },
+  "emitsideao": {
+    "all": false
+  },
+  "drops": [
+    {
+      "type": "block",
+      "code": "hydroponics:growlamp-ceiling",
+      "quantity": {
+        "avg": 1
+      }
+    }
+  ],
+  "collisionboxByType": {
+    "*-ceiling": {
+      "x1": 0.0625,
+      "y1": 0.8125,
+      "z1": 0.0625,
+      "x2": 0.9375,
+      "y2": 1,
+      "z2": 0.9375
+    },
+    "*-floor": {
+      "x1": 0.0625,
+      "y1": 0,
+      "z1": 0.0625,
+      "x2": 0.9375,
+      "y2": 0.1875,
+      "z2": 0.9375
+    }
+  },
+  "selectionboxByType": {
+    "*-ceiling": {
+      "x1": 0.0625,
+      "y1": 0.8125,
+      "z1": 0.0625,
+      "x2": 0.9375,
+      "y2": 1,
+      "z2": 0.9375
+    },
+    "*-floor": {
+      "x1": 0.0625,
+      "y1": 0,
+      "z1": 0.0625,
+      "x2": 0.9375,
+      "y2": 0.1875,
+      "z2": 0.9375
+    }
+  },
+  "guiTransform": {
+    "rotation": {
+      "x": -30,
+      "y": 45,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.9,
+      "z": 0.5
+    },
+    "scale": 1.3
+  }
+}

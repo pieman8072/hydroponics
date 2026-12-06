@@ -1,0 +1,80 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "frame": "hydroponics:block/lampframe",
+    "glow": "hydroponics:block/lampglow"
+  },
+  "elements": [
+    {
+      "name": "Panel",
+      "from": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "to": [
+        15.0,
+        3.0,
+        15.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "uv": [
+            1.0,
+            13.0,
+            15.0,
+            16.0
+          ]
+        },
+        "south": {
+          "texture": "#frame",
+          "uv": [
+            1.0,
+            13.0,
+            15.0,
+            16.0
+          ]
+        },
+        "east": {
+          "texture": "#frame",
+          "uv": [
+            1.0,
+            13.0,
+            15.0,
+            16.0
+          ]
+        },
+        "west": {
+          "texture": "#frame",
+          "uv": [
+            1.0,
+            13.0,
+            15.0,
+            16.0
+          ]
+        },
+        "up": {
+          "texture": "#glow",
+          "uv": [
+            1.0,
+            1.0,
+            15.0,
+            15.0
+          ],
+          "glow": 255
+        },
+        "down": {
+          "texture": "#frame",
+          "uv": [
+            1.0,
+            1.0,
+            15.0,
+            15.0
+          ]
+        }
+      }
+    }
+  ]
+}

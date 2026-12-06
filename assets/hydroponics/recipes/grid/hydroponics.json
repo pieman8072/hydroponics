@@ -1,0 +1,79 @@
+[
+  {
+    "ingredientPattern": "PRP,PPP",
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "quantity": 1
+      },
+      "R": {
+        "type": "item",
+        "code": "game:resin",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "output": {
+      "type": "block",
+      "code": "hydroponics:farmland-hydroponic-empty",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "GGG,CQC",
+    "ingredients": {
+      "G": {
+        "type": "block",
+        "code": "game:glass-plain",
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:ingot-copper",
+        "quantity": 1
+      },
+      "Q": {
+        "type": "item",
+        "code": "game:clearquartz",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "output": {
+      "type": "block",
+      "code": "hydroponics:growlamp-ceiling",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "KSB",
+    "shapeless": true,
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:potash",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saltpeter",
+        "quantity": 1
+      },
+      "B": {
+        "type": "item",
+        "code": "game:bonemeal",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "output": {
+      "type": "item",
+      "code": "hydroponics:nutrientconcentrate",
+      "quantity": 4
+    }
+  }
+]

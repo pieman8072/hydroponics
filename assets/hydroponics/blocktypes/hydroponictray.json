@@ -1,0 +1,140 @@
+{
+  "code": "farmland",
+  "class": "hydroponics.HydroponicTray",
+  "entityClass": "hydroponics.HydroponicTray",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "hydroponic"
+      ]
+    },
+    {
+      "code": "water",
+      "states": [
+        "empty",
+        "filled"
+      ]
+    }
+  ],
+  "attributes": {
+    "mapColorCode": "settlement",
+    "debuffUnaffectedDrops": [
+      "seeds-*"
+    ],
+    "liquidBarrierOnSides": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fertilizedSound": {
+      "sound": "block/dirt",
+      "range": 12
+    },
+    "handbook": {
+      "extraSections": [
+        {
+          "title": "hydroponics:handbook-tray-title",
+          "text": "hydroponics:handbook-tray-text"
+        }
+      ]
+    }
+  },
+  "creativeinventory": {
+    "general": [
+      "farmland-hydroponic-empty"
+    ],
+    "hydroponics": [
+      "farmland-hydroponic-empty"
+    ]
+  },
+  "shapeByType": {
+    "*-empty": {
+      "base": "hydroponics:block/tray-empty"
+    },
+    "*-filled": {
+      "base": "hydroponics:block/tray-filled"
+    }
+  },
+  "textures": {
+    "wood": {
+      "base": "hydroponics:block/traywood"
+    },
+    "medium": {
+      "base": "hydroponics:block/growmedium"
+    },
+    "water": {
+      "base": "hydroponics:block/traywater"
+    }
+  },
+  "blockmaterial": "Wood",
+  "drawtype": "json",
+  "fertility": 50,
+  "replaceable": 500,
+  "resistance": 1.5,
+  "lightAbsorption": 0,
+  "sounds": {
+    "place": "block/planks",
+    "break": "block/planks",
+    "hit": "block/planks",
+    "walk": "walk/wood"
+  },
+  "sideopaque": {
+    "all": false,
+    "down": true
+  },
+  "sidesolid": {
+    "all": true,
+    "up": false
+  },
+  "sideao": {
+    "all": true
+  },
+  "emitsideao": {
+    "all": false
+  },
+  "drops": [
+    {
+      "type": "block",
+      "code": "hydroponics:farmland-hydroponic-empty",
+      "quantity": {
+        "avg": 1
+      }
+    }
+  ],
+  "collisionbox": {
+    "x1": 0,
+    "y1": 0,
+    "z1": 0,
+    "x2": 1,
+    "y2": 0.9375,
+    "z2": 1
+  },
+  "selectionbox": {
+    "x1": 0,
+    "y1": 0,
+    "z1": 0,
+    "x2": 1,
+    "y2": 0.9375,
+    "z2": 1
+  },
+  "heldTpIdleAnimation": "holdbothhandslarge",
+  "heldRightReadyAnimation": "heldblockready",
+  "heldTpUseAnimation": "twohandplaceblock",
+  "tpHandTransform": {
+    "translation": {
+      "x": -1.23,
+      "y": -0.91,
+      "z": -0.8
+    },
+    "rotation": {
+      "x": -2,
+      "y": 25,
+      "z": -78
+    },
+    "scale": 0.4
+  }
+}
