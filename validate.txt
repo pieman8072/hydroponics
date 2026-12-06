@@ -1,0 +1,19 @@
+
+OK  assets/hydroponics/itemtypes/nutrientconcentrate.json: 1 variants expand
+OK  assets/hydroponics/blocktypes/hydroponictray.json: 2 variants expand
+OK  assets/hydroponics/blocktypes/growlamp.json: 2 variants expand
+OK  8 lang keys used in C# are translated
+OK  assets/hydroponics/itemtypes/nutrientconcentrate.json: handbook extraSections keys translated
+OK  assets/hydroponics/blocktypes/hydroponictray.json: handbook extraSections keys translated
+OK  assets/hydroponics/blocktypes/growlamp.json: handbook extraSections keys translated
+OK  assets/hydroponics/recipes/grid/hydroponics.json[0]: game:plank-* -> vanilla 'plank' exists
+OK  assets/hydroponics/recipes/grid/hydroponics.json[0]: game:resin -> vanilla 'resin' exists
+OK  assets/hydroponics/recipes/grid/hydroponics.json[1]: game:ingot-copper -> vanilla 'ingot' exists
+OK  assets/hydroponics/recipes/grid/hydroponics.json[1]: game:clearquartz -> vanilla 'clearquartz' exists
+OK  assets/hydroponics/recipes/grid/hydroponics.json[2]: game:potash -> vanilla 'potash' exists
+OK  assets/hydroponics/recipes/grid/hydroponics.json[2]: game:saltpeter -> vanilla 'saltpeter' exists
+OK  assets/hydroponics/recipes/grid/hydroponics.json[2]: game:bonemeal -> vanilla 'bonemeal' exists
+OK  vanilla uses handbook extraSections too (18 files, e.g. assets/survival/itemtypes/resource/charcoal.json)
+::warning::assets/hydroponics/recipes/grid/hydroponics.json[1]: game:glass-plain: no vanilla file named 'glass' (may exist under another file name)
+
+11 JSON files checked: 0 errors, 1 warnings

@@ -1,0 +1,9 @@
+== Hydroponics 1.0.0 ==
+• Log deep scan: Hydroponics wrote 1 kind(s) of ordinary line(s) that sound like trouble (1 line(s))
+  [hydroponics] [selftest] PASS salt water is refused
+  The mod didn't mark these as errors, so they may be nothing: a setting it filled in by itself, something it skipped on purpose. They are worth a look when the mod misbehaves.
+  Log deep scan: Hydroponics (/doctor deepscan hydroponics)
+• Hydroponics changes the game's code in 1 place(s), none of them changed by another mod
+  BlockEntitySoilNutrition.OnBlockInteract: runs before it
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+Everything about Hydroponics (/doctor mod hydroponics)

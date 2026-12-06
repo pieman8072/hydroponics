@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Restored /home/runner/work/hydroponics/hydroponics/Hydroponics.csproj (in 74 ms).
+  Hydroponics -> /home/runner/work/hydroponics/hydroponics/bin/Release/Hydroponics.dll
+  Zipping directory "/home/runner/work/hydroponics/hydroponics/obj/package/" to "/home/runner/work/hydroponics/hydroponics/bin/Release/hydroponics_1.0.0.zip".
+  Packaged mod: /home/runner/work/hydroponics/hydroponics/bin/Release/hydroponics_1.0.0.zip
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.54
