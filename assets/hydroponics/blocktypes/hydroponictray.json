@@ -31,7 +31,7 @@
       1.0
     ],
     "fertilizedSound": {
-      "sound": "block/dirt",
+      "sound": "game:block/dirt",
       "range": 12
     },
     "handbook": {
@@ -77,10 +77,10 @@
   "resistance": 1.5,
   "lightAbsorption": 0,
   "sounds": {
-    "place": "block/planks",
-    "break": "block/planks",
-    "hit": "block/planks",
-    "walk": "walk/wood"
+    "place": "game:block/planks",
+    "break": "game:block/planks",
+    "hit": "game:block/planks",
+    "walk": "game:walk/wood"
   },
   "sideopaque": {
     "all": false,

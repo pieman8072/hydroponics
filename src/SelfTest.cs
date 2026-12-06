@@ -121,7 +121,15 @@ namespace Hydroponics
 
         private void CheckLang()
         {
-            foreach (string k in new[] { "block-farmland-hydroponic-empty", "block-growlamp-ceiling", "item-nutrientconcentrate",
+            // block names come from wildcard lang keys, which the game resolves through GetHeldItemName
+            foreach (Block b in new[] { trayEmpty, trayFilled, lampCeiling, lampFloor })
+            {
+                if (b == null) continue;
+                string want = b is BlockGrowLamp ? "Grow lamp" : "Hydroponic tray";
+                string got = b.GetHeldItemName(new ItemStack(b));
+                Check($"{b.Code.Path} is named '{want}'", got == want, $"got '{got}'");
+            }
+            foreach (string k in new[] { "item-nutrientconcentrate",
                          "tray-full", "nutrients-full", "info-nowater", "help-addwater", "help-addnutrients",
                          "handbook-tray-title", "handbook-tray-text", "handbook-lamp-title", "handbook-lamp-text" })
             {
@@ -293,6 +301,8 @@ namespace Hydroponics
             float rate = tray.GetGrowthRate(flax.CropProps.RequiredNutrient);
             Check("watered, fed tray grows at the best soil rate or better", rate >= 1.0f, $"growth rate {rate:0.###}");
 
+            CompareWithFarmland(flax, tray);
+
             int stageBefore = tray.GetCropStage(ba.GetBlock(p1.UpCopy()));
             float waterBefore = tray.WaterLitres;
             float nBefore = tray.Nutrients[(int)flax.CropProps.RequiredNutrient];
@@ -352,18 +362,44 @@ namespace Hydroponics
                 Check("a tray that runs dry shows empty again", ba.GetBlock(p2) == trayEmpty, ba.GetBlock(p2).Code.ToString());
             }
 
-            // ---- saving
+            // ---- saving: write the live tray's state, change it, read it back
             var tree = new TreeAttribute();
             tray.ToTreeAttributes(tree);
-            var copy = new BlockEntityHydroponicTray();
-            copy.FromTreeAttributes(tree, world);
-            Check("water, reserve and capacity are saved", Math.Abs(copy.WaterLitres - tray.WaterLitres) < 0.001f
-                && Math.Abs(copy.NutrientReserve - tray.NutrientReserve) < 0.001f && Math.Abs(copy.Capacity - tray.Capacity) < 0.001f,
-                $"{copy.WaterLitres}/{copy.NutrientReserve}/{copy.Capacity}");
+            float savedWater = tray.WaterLitres, savedReserve = tray.NutrientReserve;
+            tray.SetWaterForTest(1);
+            tray.FromTreeAttributes(tree, world);
+            Check("water, reserve and capacity are saved", Math.Abs(tray.WaterLitres - savedWater) < 0.001f
+                && Math.Abs(tray.NutrientReserve - savedReserve) < 0.001f && Math.Abs(tray.Capacity - cfg.ReservoirLitres) < 0.001f,
+                $"{tray.WaterLitres}/{tray.NutrientReserve}/{tray.Capacity}, saved {savedWater}/{savedReserve}");
+            tray.MarkDirty(true);
 
             // ---- lamp: light at the crop, after the server has relit
             ba.SetBlock(lampCeiling.Id, p1.UpCopy(2));
             sapi.Event.RegisterCallback(_ => Guard("lamp light", () => CheckLampLight(tray, p1), true), 3000);
+        }
+
+        /// <summary>
+        /// Growth over a few days depends on the weather at the CI spawn, so also compare the time to the next growth stage
+        /// with vanilla farmland (medium fertility, watered) holding the same crop. The tray should be about twice as fast.
+        /// </summary>
+        private void CompareWithFarmland(Block crop, BlockEntityHydroponicTray tray)
+        {
+            IWorldAccessor world = sapi.World;
+            IBlockAccessor ba = world.BlockAccessor;
+            Block farmland = world.GetBlock(new AssetLocation("game:farmland-dry-medium"));
+            if (farmland == null) { Fail("compare with farmland", "game:farmland-dry-medium missing"); return; }
+            BlockPos fp = At(-3, 1, 0);
+            ba.SetBlock(farmland.Id, fp, new ItemStack(farmland));
+            var be = ba.GetBlockEntity(fp) as BlockEntityFarmland;
+            if (be == null) { Fail("compare with farmland", "farmland has no block entity"); return; }
+            be.WaterFarmland(1, false);
+            be.TryPlant(crop, null, null, null);
+            double vanilla = 0, ours = 0;
+            for (int i = 0; i < 20; i++) { vanilla += be.GetHoursForNextStage(); ours += tray.GetHoursForNextStage(); }
+            Add($"INFO hours to the next flax stage: tray {ours / 20:0.#}, watered medium farmland {vanilla / 20:0.#} (moisture {be.MoistureLevel:0.##})");
+            Check("crops in a tray reach the next stage much sooner than in watered farmland", ours < vanilla * 0.8, $"tray {ours / 20:0.#} h, farmland {vanilla / 20:0.#} h");
+            ba.SetBlock(0, fp.UpCopy());
+            ba.SetBlock(0, fp);
         }
 
         private void CheckBucketPour(BlockEntityHydroponicTray tray)

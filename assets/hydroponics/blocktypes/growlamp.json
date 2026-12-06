@@ -55,9 +55,9 @@
   "replaceable": 100,
   "resistance": 1,
   "sounds": {
-    "place": "block/glass",
-    "break": "block/glass",
-    "hit": "block/glass"
+    "place": "game:block/glass",
+    "break": "game:block/glass",
+    "hit": "game:block/glass"
   },
   "sideopaque": {
     "all": false

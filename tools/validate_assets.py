@@ -130,6 +130,27 @@ for path, data in jsons.items():
             if exists("textures", tx["base"], ".png") is False:
                 errors.append(f"{r}: texture '{tx['base']}' not found")
 
+# ---------- sounds: a sound without a domain is looked up in the mod's own sounds ----------
+def walk_sounds(obj, where):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k.lower() in ("sounds", "fertilizedsound") or k.lower().endswith("sound"):
+                vals = v.values() if isinstance(v, dict) else [v]
+                for sv in vals:
+                    name = sv.get("sound") if isinstance(sv, dict) else sv
+                    if isinstance(name, str) and name and ":" not in name and not os.path.exists(
+                            os.path.join(root, "assets", modid, "sounds", name + ".ogg")):
+                        errors.append(f"{where}: sound '{name}' needs a domain (game:{name}); the mod has no such sound")
+            walk_sounds(v, where)
+    elif isinstance(obj, list):
+        for v in obj:
+            walk_sounds(v, where)
+
+
+for path, data in jsons.items():
+    if "/blocktypes/" in path or "/itemtypes/" in path:
+        walk_sounds(data, rel(path))
+
 # ---------- entities ----------
 for path, data in jsons.items():
     if "/entities/" not in path:
