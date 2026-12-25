@@ -1,0 +1,184 @@
+25.12.2026 14:16:22 [Notification]     ~/work/hydroponics/hydroponics/vs/Mods
+25.12.2026 14:16:22 [Server Notification]     ~/work/hydroponics/hydroponics/vs/Mods
+25.12.2026 14:16:23 [Notification] External Origins in load order: modorigin@~/work/hydroponics/hydroponics/vs/assets/creative/, modorigin@~/work/hydroponics/hydroponics/vs/assets/survival/, mod@hydroponics_1.0.1.zip, mod@vintagedoctor_1.14.0.zip
+25.12.2026 14:16:23 [Notification] Mods, sorted by dependency: game, hydroponics, vintagedoctor, creative, survival
+25.12.2026 14:16:23 [Server Notification] External Origins in load order: modorigin@~/work/hydroponics/hydroponics/vs/assets/creative/, modorigin@~/work/hydroponics/hydroponics/vs/assets/survival/, mod@hydroponics_1.0.1.zip, mod@vintagedoctor_1.14.0.zip
+25.12.2026 14:16:23 [Server Notification] Mods, sorted by dependency: game, hydroponics, vintagedoctor, creative, survival
+25.12.2026 14:16:23.305 [VerboseDebug] [VSCreativeMod.dll] Check for mod systems in mod ~/work/hydroponics/hydroponics/vs/Mods/VSCreativeMod.dll
+25.12.2026 14:16:23.362 [VerboseDebug] [VSCreativeMod.dll] Selected assembly ~/work/hydroponics/hydroponics/vs/Mods/VSCreativeMod.dll
+25.12.2026 14:16:23.373 [VerboseDebug] [VSEssentials.dll] Check for mod systems in mod ~/work/hydroponics/hydroponics/vs/Mods/VSEssentials.dll
+25.12.2026 14:16:23.385 [VerboseDebug] [VSEssentials.dll] Selected assembly ~/work/hydroponics/hydroponics/vs/Mods/VSEssentials.dll
+25.12.2026 14:16:23.386 [VerboseDebug] [VSSurvivalMod.dll] Check for mod systems in mod ~/work/hydroponics/hydroponics/vs/Mods/VSSurvivalMod.dll
+25.12.2026 14:16:23.396 [VerboseDebug] [VSSurvivalMod.dll] Selected assembly ~/work/hydroponics/hydroponics/vs/Mods/VSSurvivalMod.dll
+25.12.2026 14:16:23.471 [VerboseDebug] [hydroponics] Check for mod systems in mod /tmp/tmp.vPiIXglLBb/data/Cache/unpack/hydroponics_1.0.1.zip_5f1da02cf0ed/Hydroponics.dll
+25.12.2026 14:16:23.473 [VerboseDebug] [hydroponics] Loaded assembly /tmp/tmp.vPiIXglLBb/data/Cache/unpack/hydroponics_1.0.1.zip_5f1da02cf0ed/Hydroponics.dll
+25.12.2026 14:16:23.487 [VerboseDebug] Instantiate mod systems for hydroponics
+25.12.2026 14:16:32 [Notification]         Hydroponics.HydroponicsModSystem
+25.12.2026 14:16:32 [Notification]     Mod 'hydroponics_1.0.1.zip' (hydroponics):
+25.12.2026 14:16:32 [Notification] [hydroponics] SelfTestOnStart is on: the self-test will run once the world is loaded.
+25.12.2026 14:16:32 [Server Notification]         Hydroponics.HydroponicsModSystem
+25.12.2026 14:16:32 [Server Notification]     Mod 'hydroponics_1.0.1.zip' (hydroponics):
+25.12.2026 14:16:32 [Server Notification] [hydroponics] SelfTestOnStart is on: the self-test will run once the world is loaded.
+25.12.2026 14:16:32.614 [VerboseDebug] Starting system: HydroponicsModSystem
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] INFO flax did not grow in 4 days (stage 1 -> 1); spawn is cold (-0.7 °C), as in vanilla
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] INFO hours to the next flax stage: tray 31.8, watered medium farmland 49.9 (moisture 1)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS a full tray takes nothing
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS a growing crop uses water (about 1.5 L a day)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS a tray next to water fills itself
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS a tray that runs dry shows empty again
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS a tray with no water next to it doesn't refill
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS a tray with water shows filled
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS adding 10 L of water
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS all 3 crafting recipes loaded with resolved outputs
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS creative tab holds the tray, the lamp and the concentrate
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS creative tab name translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS crops in a tray reach the next stage much sooner than in watered farmland
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty block entity is BlockEntityHydroponicTray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty code starts with 'farmland' (no double growth from wild-crop ticks)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty drops an empty tray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty has fertility (crops can stand on it)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty is farmland to the game (BlockFarmland)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty is named 'Hydroponic tray'
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty registered as BlockHydroponicTray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled block entity is BlockEntityHydroponicTray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled code starts with 'farmland' (no double growth from wild-crop ticks)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled drops an empty tray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled has fertility (crops can stand on it)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled is farmland to the game (BlockFarmland)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled is named 'Hydroponic tray'
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled registered as BlockHydroponicTray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS flax can be planted in the tray
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-ceiling drops a (ceiling) grow lamp
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-ceiling gives light 22
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-ceiling is named 'Grow lamp'
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-ceiling registered as BlockGrowLamp
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-floor drops a (ceiling) grow lamp
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-floor gives light 22
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-floor is named 'Grow lamp'
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growlamp-floor registered as BlockGrowLamp
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS growth bonus info text
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS interaction patch on BlockEntitySoilNutrition.OnBlockInteract is applied
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lamp clicked on a ceiling hangs
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lamp clicked on a floor stands
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'handbook-lamp-text' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'handbook-lamp-title' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'handbook-tray-text' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'handbook-tray-title' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'help-addnutrients' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'help-addwater' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'info-nowater' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'item-nutrientconcentrate' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'nutrients-full' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS lang 'tray-full' translated
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS new tray is dry and shows empty
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS new tray starts with the base nutrients
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS nutrient concentrate is accepted
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS nutrient concentrate is not a vanilla fertiliser (the tray handles it)
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS nutrient concentrate is recognised as concentrate
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS nutrient concentrate item registered
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS nutrient info text
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS nutrients are topped up to the target from the reserve
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS placed tray has its block entity
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS pouring a full bucket into a tray with room for 4 L takes 4 L
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS salt water does not count as fresh water
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS salt water is refused
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS the block entity survives the switch to filled
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS the crop's nutrient stays topped up
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS the nutrient reserve has a limit
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS the top-up came out of the reserve
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS the tray stays fully moist while it has water
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS tray capacity comes from the config
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS tray growth is multiplied by the hydroponics bonus
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS vanilla water portion counts as fresh water
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS water info text
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS water is capped at the capacity
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS water makes the tray fully moist
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS water, reserve and capacity are saved
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS watered, fed tray grows at the best soil rate or better
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS weed removal leaves crops alone
+25.12.2026 14:16:45 [Notification] [hydroponics] [selftest] PASS weeds (game:tallgrass-veryshort-free) don't grow in trays
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] INFO flax did not grow in 4 days (stage 1 -> 1); spawn is cold (-0.7 °C), as in vanilla
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] INFO hours to the next flax stage: tray 31.8, watered medium farmland 49.9 (moisture 1)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS a full tray takes nothing
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS a growing crop uses water (about 1.5 L a day)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS a tray next to water fills itself
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS a tray that runs dry shows empty again
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS a tray with no water next to it doesn't refill
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS a tray with water shows filled
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS adding 10 L of water
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS all 3 crafting recipes loaded with resolved outputs
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS creative tab holds the tray, the lamp and the concentrate
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS creative tab name translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS crops in a tray reach the next stage much sooner than in watered farmland
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty block entity is BlockEntityHydroponicTray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty code starts with 'farmland' (no double growth from wild-crop ticks)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty drops an empty tray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty has fertility (crops can stand on it)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty is farmland to the game (BlockFarmland)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty is named 'Hydroponic tray'
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-empty registered as BlockHydroponicTray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled block entity is BlockEntityHydroponicTray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled code starts with 'farmland' (no double growth from wild-crop ticks)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled drops an empty tray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled has fertility (crops can stand on it)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled is farmland to the game (BlockFarmland)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled is named 'Hydroponic tray'
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS farmland-hydroponic-filled registered as BlockHydroponicTray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS flax can be planted in the tray
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-ceiling drops a (ceiling) grow lamp
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-ceiling gives light 22
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-ceiling is named 'Grow lamp'
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-ceiling registered as BlockGrowLamp
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-floor drops a (ceiling) grow lamp
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-floor gives light 22
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-floor is named 'Grow lamp'
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growlamp-floor registered as BlockGrowLamp
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS growth bonus info text
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS interaction patch on BlockEntitySoilNutrition.OnBlockInteract is applied
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lamp clicked on a ceiling hangs
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lamp clicked on a floor stands
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'handbook-lamp-text' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'handbook-lamp-title' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'handbook-tray-text' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'handbook-tray-title' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'help-addnutrients' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'help-addwater' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'info-nowater' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'item-nutrientconcentrate' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'nutrients-full' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS lang 'tray-full' translated
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS new tray is dry and shows empty
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS new tray starts with the base nutrients
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS nutrient concentrate is accepted
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS nutrient concentrate is not a vanilla fertiliser (the tray handles it)
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS nutrient concentrate is recognised as concentrate
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS nutrient concentrate item registered
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS nutrient info text
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS nutrients are topped up to the target from the reserve
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS placed tray has its block entity
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS pouring a full bucket into a tray with room for 4 L takes 4 L
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS salt water does not count as fresh water
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS salt water is refused
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS the block entity survives the switch to filled
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS the crop's nutrient stays topped up
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS the nutrient reserve has a limit
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS the top-up came out of the reserve
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS the tray stays fully moist while it has water
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS tray capacity comes from the config
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS tray growth is multiplied by the hydroponics bonus
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS vanilla water portion counts as fresh water
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS water info text
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS water is capped at the capacity
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS water makes the tray fully moist
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS water, reserve and capacity are saved
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS watered, fed tray grows at the best soil rate or better
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS weed removal leaves crops alone
+25.12.2026 14:16:45 [Server Notification] [hydroponics] [selftest] PASS weeds (game:tallgrass-veryshort-free) don't grow in trays
+25.12.2026 14:16:48 [Notification] [hydroponics] [selftest] DONE 77 passed, 0 failed (game 1.22.8)
+25.12.2026 14:16:48 [Notification] [hydroponics] [selftest] INFO block light from a grow lamp: 21 right below it, 20 two below
+25.12.2026 14:16:48 [Notification] [hydroponics] [selftest] PASS a grow lamp right above a crop lights it like full sun (block light 19+)
+25.12.2026 14:16:48 [Notification] [hydroponics] [selftest] PASS lamp light gives full-speed growth
+25.12.2026 14:16:48 [Server Notification] [hydroponics] [selftest] DONE 77 passed, 0 failed (game 1.22.8)
+25.12.2026 14:16:48 [Server Notification] [hydroponics] [selftest] INFO block light from a grow lamp: 21 right below it, 20 two below
+25.12.2026 14:16:48 [Server Notification] [hydroponics] [selftest] PASS a grow lamp right above a crop lights it like full sun (block light 19+)
+25.12.2026 14:16:48 [Server Notification] [hydroponics] [selftest] PASS lamp light gives full-speed growth
