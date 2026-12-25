@@ -2,6 +2,10 @@
 
 All notable changes to Hydroponics are listed here (newest first).
 
+## [1.0.1] - 2026-12-26
+### Fixed
+- A typing mistake in `ModConfig/hydroponics.json` no longer makes the mod overwrite the whole file with the defaults.
+
 ## [1.0.0] - 2026-12-06
 ### Added
 - **Hydroponic tray.** Plant seeds in it like farmland, no soil or hoe needed. It holds 50 litres of water and keeps the crop fully watered while it has any. Pour in water with a bucket, jug or bowl, or put the tray next to water and it refills itself.
