@@ -356,6 +356,7 @@ namespace Hydroponics
                     bool refilled = tray2.RefillFromAdjacentWater();
                     tray2.AddWater(0);
                     Check("a tray next to water fills itself", refilled && Math.Abs(tray2.WaterLitres - tray2.Capacity) < 0.01f, $"water {tray2.WaterLitres}");
+                    CheckRefillIsSent(tray2);
                     ba.SetBlock(0, p2.EastCopy(), BlockLayersAccess.Fluid);
                 }
                 tray2.SetWaterForTest(0);
@@ -400,6 +401,19 @@ namespace Hydroponics
             Check("crops in a tray reach the next stage much sooner than in watered farmland", ours < vanilla * 0.8, $"tray {ours / 20:0.#} h, farmland {vanilla / 20:0.#} h");
             ba.SetBlock(0, fp.UpCopy());
             ba.SetBlock(0, fp);
+        }
+
+        /// <summary>The block info is drawn by the players' games, so they have to be told when a tray fills up by itself.</summary>
+        private void CheckRefillIsSent(BlockEntityHydroponicTray trayByWater)
+        {
+            trayByWater.SetWaterForTest(20);
+            int before = trayByWater.SentForTest;
+            trayByWater.ShortUpdateForTest();
+            Check("players see it when a partly full tray fills itself", Math.Abs(trayByWater.WaterLitres - trayByWater.Capacity) < 0.01f && trayByWater.SentForTest == before + 1,
+                $"water {trayByWater.WaterLitres}, sent {trayByWater.SentForTest - before} times");
+            before = trayByWater.SentForTest;
+            for (int i = 0; i < 5; i++) trayByWater.ShortUpdateForTest();
+            Check("a full tray next to water isn't sent over and over", trayByWater.SentForTest == before, $"sent {trayByWater.SentForTest - before} times");
         }
 
         private void CheckBucketPour(BlockEntityHydroponicTray tray)

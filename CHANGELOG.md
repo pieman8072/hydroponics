@@ -2,8 +2,9 @@
 
 All notable changes to Hydroponics are listed here (newest first).
 
-## [1.0.1] - 2026-12-26
+## [1.0.1] - 2026-12-27
 ### Fixed
+- A partly full tray that refills itself from water next to it shows the new amount straight away. It used to show the old one for several minutes.
 - A typing mistake in `ModConfig/hydroponics.json` no longer makes the mod overwrite the whole file with the defaults.
 
 ## [1.0.0] - 2026-12-06

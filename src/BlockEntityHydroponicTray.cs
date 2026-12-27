@@ -98,13 +98,12 @@ namespace Hydroponics
         {
             base.ShortUpdate(dt);
             bool had = HasWater;
-            RefillFromAdjacentWater();
+            bool refilled = RefillFromAdjacentWater();
             if (HasWater) moistureLevel = 1;
-            if (had != HasWater)
-            {
-                UpdateFarmlandBlock();
-                MarkDirty(true);
-            }
+            bool changedLook = had != HasWater;
+            if (changedLook) UpdateFarmlandBlock();
+            // A partly full tray that fills up looks the same, but the block info shows the litres.
+            if (refilled || changedLook) MarkDirty(changedLook);
         }
 
         /// <summary>How fast the crop may grow from block light alone (1 = full speed), using the game's own sunlight rule.</summary>
@@ -347,6 +346,17 @@ namespace Hydroponics
         {
             WaterLitres = GameMath.Clamp(litres, 0, Capacity);
             UpdateFarmlandBlock();
+        }
+
+        internal void ShortUpdateForTest() => ShortUpdate(4.5f);
+
+        /// <summary>How often the tray was sent to the players.</summary>
+        internal int SentForTest { get; private set; }
+
+        public override void MarkDirty(bool redrawOnClient = false, IPlayer skipPlayer = null)
+        {
+            SentForTest++;
+            base.MarkDirty(redrawOnClient, skipPlayer);
         }
 
         internal float MoistureForTest => moistureLevel;
